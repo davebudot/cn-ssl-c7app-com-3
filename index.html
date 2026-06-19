@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>资料整理与索引 · c7c7.app 概述</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #f9f7f4;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+      color: #1e1e1e;
+      line-height: 1.65;
+    }
+
+    /* 深色 head 区 */
+    .hero {
+      background: linear-gradient(145deg, #0b1a2a 0%, #162b3c 100%);
+      padding: 5rem 2rem 4rem;
+      text-align: center;
+      color: #e3e9ef;
+    }
+
+    .hero h1 {
+      font-size: 2.3rem;
+      font-weight: 500;
+      letter-spacing: 0.02em;
+      margin-bottom: 1rem;
+    }
+
+    .hero p {
+      max-width: 720px;
+      margin: 0 auto;
+      font-size: 1.1rem;
+      color: #bcccd9;
+    }
+
+    .hero .tagline {
+      display: inline-block;
+      margin-top: 1.6rem;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255,255,255,0.12);
+      padding: 0.45rem 1.4rem;
+      border-radius: 40px;
+      font-size: 0.95rem;
+      color: #cddce8;
+    }
+
+    /* 正文浅色区 */
+    .wrapper {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 2.8rem 1.8rem 4rem;
+    }
+
+    section {
+      margin-bottom: 3.2rem;
+    }
+
+    h2 {
+      font-size: 1.6rem;
+      font-weight: 480;
+      letter-spacing: -0.01em;
+      border-left: 4px solid #2b6b8f;
+      padding-left: 1rem;
+      margin-bottom: 1.3rem;
+      color: #1f3b4a;
+    }
+
+    .intro-text {
+      font-size: 1.05rem;
+      margin-bottom: 1.8rem;
+      color: #2c3e4e;
+    }
+
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.8rem;
+      margin: 1.6rem 0;
+    }
+
+    .feature-card {
+      background: #ffffff;
+      border-radius: 14px;
+      padding: 1.8rem 1.5rem;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.03);
+      border: 1px solid #eae7e1;
+      transition: box-shadow 0.2s;
+    }
+
+    .feature-card h3 {
+      font-size: 1.2rem;
+      font-weight: 470;
+      margin-bottom: 0.6rem;
+      color: #1e4d64;
+    }
+
+    .feature-card p {
+      font-size: 0.98rem;
+      color: #3d4f5b;
+    }
+
+    .usage-note {
+      background: #f0ede7;
+      border-radius: 18px;
+      padding: 1.6rem 2rem;
+      margin: 2rem 0 2.4rem;
+    }
+
+    .usage-note p {
+      margin-bottom: 0.5rem;
+    }
+
+    .usage-note strong {
+      color: #1f5570;
+    }
+
+    .faq-summary {
+      background: #ffffff;
+      border-radius: 16px;
+      padding: 1.8rem 2rem;
+      border: 1px solid #e2dcd3;
+    }
+
+    .faq-summary details {
+      margin-bottom: 1rem;
+      border-bottom: 1px solid #ece8e0;
+      padding-bottom: 0.8rem;
+    }
+
+    .faq-summary details:last-child {
+      border-bottom: none;
+      margin-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    .faq-summary summary {
+      font-weight: 490;
+      cursor: pointer;
+      color: #1a4255;
+      padding: 0.2rem 0;
+    }
+
+    .faq-summary summary::-webkit-details-marker {
+      color: #3f7d9e;
+    }
+
+    .faq-summary .answer {
+      margin-top: 0.5rem;
+      padding-left: 0.3rem;
+      color: #364c59;
+      font-size: 0.97rem;
+    }
+
+    .link-sentence {
+      font-size: 1.05rem;
+      background: #ffffffd9;
+      padding: 0.8rem 1.4rem;
+      border-radius: 40px;
+      display: inline-block;
+      border: 1px solid #d6d0c7;
+      margin: 1.2rem 0 0.8rem;
+    }
+
+    .link-sentence a {
+      color: #22678a;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      font-weight: 470;
+    }
+
+    .link-sentence a:hover {
+      color: #0d3f57;
+      text-decoration-thickness: 2px;
+    }
+
+    .footer-note {
+      margin-top: 3rem;
+      padding-top: 1.6rem;
+      font-size: 0.9rem;
+      color: #5b6e7a;
+      border-top: 1px solid #dad3c9;
+      text-align: center;
+    }
+
+    @media (max-width: 600px) {
+      .hero h1 { font-size: 1.8rem; }
+      .wrapper { padding: 2rem 1.2rem; }
+      .feature-grid { gap: 1.2rem; }
+      .usage-note { padding: 1.2rem 1.4rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="hero">
+    <h1>信息目录 · 索引的一种方式</h1>
+    <p>从资料整理的角度，记录一个可查阅的站点标识。<br>它并非推荐，只是指向一个已知的网络坐标。</p>
+    <span class="tagline">整理 / 索引 / 备忘</span>
+  </div>
+
+  <div class="wrapper">
+    <section>
+      <h2>摘要</h2>
+      <div class="intro-text">
+        <p>在长期的网页归档与信息梳理过程中，有时会遇到一些需要保留下来、并不频繁变动的位置标识。这类标识本身不是内容，而是通往某个信息集合的路径。本文档记录的正是这样一个路径：<span class="link-sentence"><a href="https://cn-ssl-c7app.com">c7c7.app</a></span>，仅用于指向可访问的地址。</p>
+        <p>这里不评价其内容，也不做功能上的保证。所有记录仅基于“该地址当前可被解析”这一事实。网络信息具有流动性，访问前请自行判断。</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>特点简述</h2>
+      <div class="feature-grid">
+        <div class="feature-card">
+          <h3>单一指向</h3>
+          <p>不聚合多条地址，只保留一个明确的链接。减少索引中的冗余分支。</p>
+        </div>
+        <div class="feature-card">
+          <h3>中性标记</h3>
+          <p>不赋予正面或负面标签，仅作为可访问站点之一被记录。</p>
+        </div>
+        <div class="feature-card">
+          <h3>轻量记录</h3>
+          <p>不包含跳转脚本或跟踪参数，是一个干净的超链接引用。</p>
+        </div>
+        <div class="feature-card">
+          <h3>便于归档</h3>
+          <p>在本地或线上的资料表中，可直接复制该链接作为索引项。</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>使用建议</h2>
+      <div class="usage-note">
+        <p>如果你正在整理一份个人书签或行业信息清单，可以考虑将 <strong>c7c7.app</strong> 作为一个普通条目收录。以下是一些常见的整理方式：</p>
+        <p>• 在电子表格或笔记工具中，将链接放在“待查看”列，并注明记录日期。</p>
+        <p>• 如果用于团队共享索引，建议同时添加一行简短备注（例如“站点索引，内容待确认”）。</p>
+        <p>• 定期核对链接的有效性。如果地址变更或无法访问，及时从清单中移除。</p>
+        <p>• 不要将其视为唯一信息来源，保持资料集的多源性。</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>FAQ 摘要</h2>
+      <div class="faq-summary">
+        <details>
+          <summary>这个链接指向什么类型的页面？</summary>
+          <div class="answer">目前仅能说明它是一个可访问的网址，页面内容属于该域名运营者。本页不分析其分类，也不做内容预览。</div>
+        </details>
+        <details>
+          <summary>为什么只记录这一个链接？</summary>
+          <div class="answer">在本次索引中，这个地址是一个独立节点，不与其它条目合并。多条目索引会另建页面处理。</div>
+        </details>
+        <details>
+          <summary>链接会不会失效？</summary>
+          <div class="answer">所有网络资源都有可能变更或停止服务。本索引会不定期复查，但无法保证永久有效。</div>
+        </details>
+        <details>
+          <summary>我可以直接使用这个链接做资料引用吗？</summary>
+          <div class="answer">可以。但引用时建议附带记录日期，以便他人了解信息的时效背景。</div>
+        </details>
+      </div>
+    </section>
+
+    <div class="footer-note">
+      资料整理条目 · 索引 ID: ref-2025-04 · 本页仅作信息归档参考
+    </div>
+  </div>
+</body>
+</html>
